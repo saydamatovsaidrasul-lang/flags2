@@ -1,0 +1,41 @@
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: yellow;
+  margin: 10px;
+  font-size: 50px;
+  text-align: center;
+  line-height: 200px;
+}
+.box-6 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(
+    blue 30%,
+    red 30% 35%,
+    white 35% 65%,
+    red 65% 70%,
+    green 70% 100%
+  );
+}
+.box-5 {
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(red 30%, white 30% 100%);
+  border-radius: 50%;
+}
+.box-4 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient( black 33.3%, red 33.3% 66.6%, gold 66.6% 100%) ;
+}
+.box-3 {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(white 33.3%, blue 33.3% 66.6%, red 66.6% 100%) ;
+}
+.box-2 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient( red 33.3%, green 33.3% 66.6%, blue 66.6% 100%)
+}
